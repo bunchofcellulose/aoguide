@@ -1,4 +1,5 @@
 ---
+title: "AO Guide: astronomy olympiad guide, IOAA and INAO preparation"
 toc: false
 layout: hextra-home
 css: /assets/css/custom.css

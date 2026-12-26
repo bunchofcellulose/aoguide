@@ -1,4 +1,4 @@
-baseURL: https://aoguide.app
+baseURL: https://www.aoguide.app
 languageCode: en-us
 title: AO Guide
 theme: hextra
@@ -74,7 +74,7 @@ services:
     ID: G-BHEQ5451BE
 
 params:
-  description: Comprehensive guide for astronomy olympiads
+  description: A free guide to astronomy olympiads (IOAA, INAO, USAAAO) by an IOAA gold medallist from India, with theory notes, past papers and problem-solving advice.
   author:
     name: "Akshat Srivastava"
     email: "bunchofcellulose@gmail.com"
